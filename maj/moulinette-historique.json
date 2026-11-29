@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.8.8",
+    "publieLe": "2026-11-29T08:48:06.301Z",
+    "notes": [
+      "Chat IA : bouton « Interrompre » pendant qu’Albert répond",
+      "Quand la limite du jour d’un modèle d’Albert est atteinte, la Moulinette passe toute seule au suivant ; le nom du modèle en service s’affiche dans le Chat IA et à côté de la jauge",
+      "Jauge d’Albert plus juste : elle lit ce qu’il reste vraiment, avec un bouton pour la relire"
+    ]
+  },
+  {
     "version": "0.8.6",
     "publieLe": "2026-11-25T15:11:25.357Z",
     "notes": [
