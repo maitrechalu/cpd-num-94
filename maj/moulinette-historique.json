@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.9.1",
+    "publieLe": "2026-12-02T18:06:24.084Z",
+    "notes": [
+      "Annuaire des écoles de tous les départements, outre-mer compris : carte, IPS, collèges et effectifs, même sans connexion",
+      "Export PDF : messages clairs en cas d'échec et second essai automatique",
+      "Impression : pages figées avant l'impression (en-têtes plus jamais rognés)",
+      "Chargeur animé dès le début du calcul ; « Enregistrer… » des exports confirme puis ferme la fenêtre"
+    ]
+  },
+  {
     "version": "0.9.0",
     "publieLe": "2026-12-02T17:15:27.595Z",
     "notes": [
