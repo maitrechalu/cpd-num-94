@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.8.9",
+    "publieLe": "2026-12-02T16:56:12.678Z",
+    "notes": [
+      "Fichier départemental Repères : filles et garçons, secteurs, comparaison avec l'académie et la France",
+      "Projet regroupe l'import : les fichiers se déposent directement sur l'écran Projet",
+      "Imprimer refondu en fenêtre guidée ; exports en arrière-plan",
+      "Exporter les données : tableaux de résultats Excel, dossier pour l'IA avec questions à copier",
+      "Chat IA et dossier pour l'IA à l'échelle du département, évolution sur toutes les années importées (jusqu'à N-4)",
+      "Connexion à Albert simplifiée en deux étapes"
+    ]
+  },
+  {
     "version": "0.8.8",
     "publieLe": "2026-11-29T08:48:06.301Z",
     "notes": [
