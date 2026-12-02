@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.9.0",
+    "publieLe": "2026-12-02T17:15:27.595Z",
+    "notes": [
+      "Connexion à Albert : bouton « Valider », sans question d'essai"
+    ]
+  },
+  {
     "version": "0.8.9",
     "publieLe": "2026-12-02T16:56:12.678Z",
     "notes": [
