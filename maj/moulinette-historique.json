@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.9.2",
+    "publieLe": "2026-12-02T19:01:04.067Z",
+    "notes": [
+      "Bouton « Copier » à gauche de « PDF » sur chaque graphique et chaque tableau : à coller dans PowerPoint, Word, Excel ou un courriel"
+    ]
+  },
+  {
     "version": "0.9.1",
     "publieLe": "2026-12-02T18:06:24.084Z",
     "notes": [
