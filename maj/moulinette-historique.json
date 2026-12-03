@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.9.5",
+    "publieLe": "2026-12-03T07:26:26.374Z",
+    "notes": [
+      "Noms des écoles toujours précisés : E.E, E.M ou E.P, et (Pub) ou (Privé) ; carte : au survol, la zone de l'école s'éclaire avec sa bulle ; listes du tableau des écoles à la même largeur"
+    ]
+  },
+  {
     "version": "0.9.4",
     "publieLe": "2026-12-02T20:16:42.656Z",
     "notes": [
