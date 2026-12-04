@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.9.6",
+    "publieLe": "2026-12-04T08:56:35.100Z",
+    "notes": [
+      "Impression à deux graphiques par page : un tableau trop haut ne part plus seul sur sa page, le graphique voisin lui laisse la place. Pourcentages affichés sur toutes les barres, même étroites (écrits de bas en haut). Groupes scolaires : les écoles « A » et « B » d'un même groupe se voient aussi réunies, « Nom (Grp Sco) », dans Résultats, Cohorte et Imprimer."
+    ]
+  },
+  {
     "version": "0.9.5",
     "publieLe": "2026-12-03T07:26:26.374Z",
     "notes": [
