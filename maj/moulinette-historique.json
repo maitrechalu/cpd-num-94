@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.9.8",
+    "publieLe": "2026-12-04T16:37:39.277Z",
+    "notes": [
+      "Pourcentages des barres : orientation homogène sur un même graphique (dès qu'une étiquette se tourne, toutes se tournent)"
+    ]
+  },
+  {
     "version": "0.9.7",
     "publieLe": "2026-12-04T11:10:22.696Z",
     "notes": [
