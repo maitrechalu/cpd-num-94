@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.9.7",
+    "publieLe": "2026-12-04T11:10:22.696Z",
+    "notes": [
+      "Aperçu des pages avant d'imprimer : les vraies pages du dossier, une, quatre ou neuf à la fois. Carte du département refaite : lissée, à plat par défaut avec courbes de niveau, ou en relief avec le bouton 2D / 3D ; le passage de l'une à l'autre est animé, et changer de donnée ou de compétence fait glisser les couleurs (et le relief en 3D) sans recharger la carte."
+    ]
+  },
+  {
     "version": "0.9.6",
     "publieLe": "2026-12-04T08:56:35.100Z",
     "notes": [
