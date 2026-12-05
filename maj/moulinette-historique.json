@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.9.9",
+    "publieLe": "2026-12-05T17:17:47.711Z",
+    "notes": [
+      "Carte du département : zoom d'un pincement ou d'un double-clic, surface recalculée finement (bords lisses, relief sans stries), noms de toutes les circonscriptions écrits",
+      "Listes déroulantes : champ de recherche dès huit choix (accents ignorés, passage trouvé souligné)",
+      "Imprimer : les pages de l'aperçu arrivent l'une après l'autre ; bouton « Ajouter une entité » aligné sur les listes",
+      "Bouton « Chat IA » violet quand Albert est connecté"
+    ]
+  },
+  {
     "version": "0.9.8",
     "publieLe": "2026-12-04T16:37:39.277Z",
     "notes": [
