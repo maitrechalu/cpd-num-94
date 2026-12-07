@@ -1,5 +1,16 @@
 [
   {
+    "version": "1.6.6",
+    "publieLe": "2026-12-07T10:42:53.840Z",
+    "notes": [
+      "Nuage de mots : une réponse peut être un mot, une expression ou une phrase entière (120 caractères), affichée sur plusieurs lignes",
+      "Modération : une phrase qui contient un mot de la liste des mots bannis arrive barrée d'office",
+      "Les zones de saisie des participants s'appellent « Réponse 1, 2, 3 »",
+      "Liens d'une diapositive cliquables sur l'aperçu, la miniature et la projection ; un lien vers un fichier de l'ordinateur s'ouvre dans la Visionneuse",
+      "Le menu du clic droit ne sort plus de la fenêtre"
+    ]
+  },
+  {
     "version": "1.6.1",
     "publieLe": "2026-11-25T09:35:52.257Z",
     "notes": [
