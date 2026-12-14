@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.0.0",
+    "publieLe": "2026-12-14T09:20:58.324Z",
+    "notes": [
+      "Graphiques : sous chaque niveau, une ligne « (vu en GS) », « (vu en CP) »… rappelle que l'évaluation de début d'année porte sur ce qui a été étudié l'année précédente (titres, axes, légendes)",
+      "Seuils de comparaison : traits pointillés en travers des barres par défaut, à la place des triangles (le triangle reste proposé dans Apparence)"
+    ]
+  },
+  {
     "version": "0.9.9",
     "publieLe": "2026-12-05T17:17:47.711Z",
     "notes": [
