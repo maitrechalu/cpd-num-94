@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.7.0",
+    "publieLe": "2026-12-15T11:05:25.793Z",
+    "notes": [
+      "Images dans les questions et les nuages de mots : celles de la diapositive convertie sont proposées, à cocher (un logo répété ne l'est pas) ; on peut aussi en ajouter, en déposer ou en coller",
+      "Sur les téléphones, l'image s'agrandit au toucher ou au survol ; un clic à côté ramène au questionnaire",
+      "Un lien (Site) du plan peut porter un titre, pour le repérer entre les diapositives"
+    ]
+  },
+  {
     "version": "1.6.9",
     "publieLe": "2026-12-11T10:55:52.796Z",
     "notes": [
