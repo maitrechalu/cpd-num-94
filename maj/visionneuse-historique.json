@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.7.1",
+    "publieLe": "2026-12-21T09:42:43.240Z",
+    "notes": [
+      "Page web ouverte dans la Visionneuse : écartez deux doigts sur le pavé tactile pour grossir un détail, comme dans un navigateur",
+      "Au clavier : Ctrl ou Cmd avec « + », « - » et « 0 » pour grossir, réduire ou retrouver la taille d'origine"
+    ]
+  },
+  {
     "version": "1.7.0",
     "publieLe": "2026-12-15T11:05:25.793Z",
     "notes": [
